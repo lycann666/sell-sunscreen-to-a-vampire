@@ -1,0 +1,8 @@
+Build make.fun entry — Sell Sunscreen to a Vampire (deadline 19:50 WIB hari ini). Kerja mandiri, jangan tanya apa pun. JANGAN pakai Simular Box. JANGAN pakai Freemodel. JANGAN posting ke X. JANGAN push repo dan JANGAN submit (repo belum dibuat — parent buat via browser paralel; kamu hanya build + bundle + check).
+
+Slug: u-azazex-sell-sunscreen-to-a-vampire-77171bae. Judul: Sell Sunscreen to a Vampire. GRATIS, $2 Top 10 (1st $0,62). Deadline: 3 Des 19:50 WIB.
+
+ENTRY (pemenang pairwise 24/25, sudah lolos gate — JANGAN ubah):
+"Tired of bursting into flames before brunch? One coat of Nosferatu Noon and the sun is just… lighting."
+
+Tulis main.py (program Python yang menulis baris di atas persis ke /output/entry.txt) + README.md + LICENSE (MIT) + .gitignore + .makefun/owner.json + prompt.txt, SEMUA di dalam sesi rekaman ini. Tulis → uji → revisi main.py (MINIMAL 2 pesan tulis/edit) supaya thinking_revised lolos. Jalankan main.py lokal, verifikasi /output/entry.txt berisi persis baris di atas (cek elipsis … utuh). Grade-local vs house anchors, bundle dengan kit CLI, lalu jalankan bundle check.
